@@ -27,7 +27,7 @@ Upon studying the policy, it would seem that the effect type is set to audit and
 <img width="1912" height="1087" alt="image" src="https://github.com/user-attachments/assets/9e71f9d0-92f6-4303-a69a-02582511ad25" />
 
 ## What broke / what surprised me
-What initially surprised me was the layer of the environment that the non compliant policy was found in. I would have that that this vulnerability would appear somewhere in the security tab on the subscription layer. in retrospect, it makes since that the alert would appear in the policy section of the environment itself if it triggered an audit compliancy break. 
+What initially surprised me was the layer of the environment that the non compliant policy was found in. I would have thought that this vulnerability would appear somewhere in the security tab on the subscription layer. in retrospect, it makes since that the alert would appear in the policy section of the environment itself if it triggered an audit compliancy break. 
 
 ## Findings and recommendations
 I found that the problem is that the policy that is in charge of upholding the strict naming conventions of this subscription was set to audit. I would recommend setting the effect type of this policy to deny, since there should be no reason to allow a resource in this subscription to defy the naming policy.
