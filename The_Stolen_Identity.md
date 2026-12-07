@@ -14,7 +14,8 @@ Live multi-user Azure training tenant, Reader access.
 <img width="1918" height="1087" alt="image" src="https://github.com/user-attachments/assets/bb6945f9-4e1f-47bb-8a57-c9873ac92483" />
 3: After investigating the owners tab, I found that this app has another app created under it. With this app, the intruder can rely on more than just the client secret as a means of keeping their foothold.
 <img width="1918" height="1091" alt="image" src="https://github.com/user-attachments/assets/2d1ccc0e-8b08-42f3-8218-b9736e2a8a82" />
-<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/2cc95cea-f1fd-403b-a15b-8797d5011f98" />
+<img width="1918" height="1089" alt="SI_3" src="https://github.com/user-attachments/assets/ebbf69c0-5c1d-49b0-9ec8-b9240dc341df" />
+
 4: 
 
 
