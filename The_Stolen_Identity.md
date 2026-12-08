@@ -15,8 +15,15 @@ Live multi-user Azure training tenant, Reader access.
 3: After investigating the owners tab, I found that this app has another app created under it. With this app, the intruder can rely on more than just the client secret as a means of keeping their foothold.
 <img width="1918" height="1091" alt="image" src="https://github.com/user-attachments/assets/2d1ccc0e-8b08-42f3-8218-b9736e2a8a82" />
 <img width="1918" height="1089" alt="SI_3" src="https://github.com/user-attachments/assets/ebbf69c0-5c1d-49b0-9ec8-b9240dc341df" />
+4: While investigating under the expose an API tab, I found a custom scope the intruder placed as an extra layer of protection against the removal of their client secret.
+<img width="1921" height="1097" alt="image" src="https://github.com/user-attachments/assets/805a16f6-f691-4271-810a-ca9534b4e611" />
+5: Now that I've established that the intruder has a protected foothold and an app under his control, it's time to explore what they seek to gain from this. 
+While exploring the authentication tab, it is revealed that the intruder means to gather tokens from users via sign in response token being redirected to the intruder.  
 
-4: 
+<img width="1926" height="1087" alt="image" src="https://github.com/user-attachments/assets/56d47564-967a-48c4-bf02-4f2794ae4dd4" />
+
+<img width="532" height="726" alt="image" src="https://github.com/user-attachments/assets/eca67cda-06c7-4166-bacc-8d1f3712292e" />
+
 
 
 
